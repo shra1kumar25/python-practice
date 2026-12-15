@@ -1,7 +1,0 @@
-student = {
-    "name": "Sravan",
-    "age": 30
-}
-
-print(student.get("name"))
-print(student.get("city"))
