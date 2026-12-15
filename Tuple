@@ -1,0 +1,8 @@
+student = {
+    "name": "Sravan",
+    "age": 30
+}
+
+student["job"] = "Python Developer"
+
+print(student)

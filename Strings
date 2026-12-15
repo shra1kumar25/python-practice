@@ -1,0 +1,5 @@
+text = "python is powerful"
+
+print(text.upper())
+print(text.title())
+print(text.replace("python", "FastAPI"))
